@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Pattern Matching Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header-top">
+
+        <div class="logo-section">
+
+            <img src="images/logo.png" alt="College Logo">
+
+            <div>
+
+                <h1>Chennai Institute of Technology</h1>
+
+                <p>
+                    Department of Computer Science
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="title-section">
+
+            <h2>
+                Design and Analysis of Algorithms
+            </h2>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN CONTAINER -->
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+
+        <div class="sidebar">
+
+            <h2>DAA Dashboard</h2>
+
+            <ul>
+
+                <li>🏠 Dashboard</li>
+
+                <li>🔍 Pattern Search</li>
+
+                <li>📊 Analytics</li>
+
+                <li>⚡ Complexity</li>
+
+                <li>📚 About</li>
+
+            </ul>
+
+        </div>
+
+        <!-- MAIN CONTENT -->
+
+        <div class="main">
+
+            <div class="main-title">
+
+                <h1>
+                    Naive Pattern Matching Visualizer
+                </h1>
+
+            </div>
+
+            <!-- DASHBOARD CARDS -->
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <h3>Algorithm</h3>
+
+                    <p>Naive Search</p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Complexity</h3>
+
+                    <p>O(m × n)</p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Application</h3>
+
+                    <p>Text Searching</p>
+
+                </div>
+
+            </div>
+
+            <!-- SEARCH BOX -->
+
+            <div class="search-box">
+
+                <h2>Search Pattern</h2>
+
+                <input
+                    type="text"
+                    id="text"
+                    placeholder="Enter Main Text"
+                >
+
+                <input
+                    type="text"
+                    id="pattern"
+                    placeholder="Enter Pattern"
+                >
+
+                <button onclick="searchPattern()">
+
+                    Run Search
+
+                </button>
+
+                <!-- RESULT -->
+
+                <div id="resultBox"
+                     class="result-box">
+
+                    <h2 id="status"></h2>
+
+                    <p>
+                        Index Position :
+                        <span id="index"></span>
+                    </p>
+
+                    <p>
+                        Execution Time :
+                        <span id="time"></span>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
